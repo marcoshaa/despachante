@@ -1,0 +1,35 @@
+# Ambiente
+.env
+.env.backup
+
+# Laravel
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/
+/storage/framework/
+/storage/logs/
+/bootstrap/cache/
+*.cache
+
+# Composer
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Histórico local (dados do cliente do pai — não sobe)
+historico.json
